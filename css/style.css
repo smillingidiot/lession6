@@ -3,5 +3,6 @@
 }
 .meniu-item {
     display: inline-block;
-    
+    margin-right: 20px;
+    list-style: none;
 }
